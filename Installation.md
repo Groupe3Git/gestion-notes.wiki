@@ -2,14 +2,14 @@
 
 ## Prérequis
 
-- +*Python 3.10 ou supérieur+* (testé sous Python 3.12)
+- **Python 3.10 ou supérieur** (testé sous Python 3.12)
 - **Git** (Git Bash recommandé sous Windows)
-- **GitHub CLI (`gh`)+* (optionnel, utile pour gérer les issues et Pull Requests en ligne de commande)
+- **GitHub CLI (`gh`)** (optionnel, utile pour gérer les issues et Pull Requests en ligne de commande)
 
 ## 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Groupe3Git/gestion-notes.git)
+git clone https://github.com/Groupe3Git/gestion-notes.git
 cd gestion-notes
 ```
 

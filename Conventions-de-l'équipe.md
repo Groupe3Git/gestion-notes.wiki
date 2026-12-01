@@ -6,10 +6,10 @@ Afin de garantir un historique propre et d'éviter les régressions, tous les me
 
 - **`main`**, code de production stable correspondant aux versions publiées (tags `v*`).
 - **`develop`**, branche d'intégration regroupant les fonctionnalités validées.
-- **`feature/<numero>-<sujet>`** : développement d'une nouvelle fonctionnalité liée à une issue (ex. `feature/3-moyenne-ponderee`){
-- **`fix/<numero>-<sujet>`** : correction d'un bug lhée à une issue (ex. `fix/1-moyenne-vide`).
+- **`feature/<numero>-<sujet>`** : développement d'une nouvelle fonctionnalité liée à une issue (ex. `feature/3-moyenne-ponderee`).
+- **`fix/<numero>-<sujet>`** : correction d'un bug liée à une issue (ex. `fix/1-moyenne-vide`).
 - **`release/<version>`**: préparation d'une version avant fusion dans `main`.
-- +*`hotfix/<version>`** : correction urgente depuis `main`.
+- **`hotfix/<version>`** : correction urgente depuis `main`.
 
 > **Règle stricte :** aucun push direct n'est autorisé sur `main` ou `develop`. Tout passe par une Pull Request.
 
@@ -21,7 +21,7 @@ Chaque commit doit suivre le format :
 type(portee): description courte à l'impératif
 ```
 
-- +*Types autorisés :** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`.
+- **Types autorisés :** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`.
 - **Exemples :**
   - `docs(wiki): ajout des pages du wiki`
   - `feat(notes): moyenne ponderee par des coefficients`
